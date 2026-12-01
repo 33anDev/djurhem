@@ -10,6 +10,9 @@ public class Main {
             visaDjur(djuren[i]);
         }
 
+        Lejon simba = new Lejon("Simba", 190.0);
+        visaDjur(simba);
+
         rhino.setVikt(-3);
 
         System.out.println("Antal djur på djurhemmet: " + Djur.getAntalDjur());
