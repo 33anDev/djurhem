@@ -10,7 +10,7 @@ Utskrift från en körning:
 Rhino (12.5 kg) säger woof woof
 Lola (4.2 kg) säger Mjauuu!
 Simba (190.0 kg) säger ROAR!
-Fel: -3.0 kg går inte, vikten stoppades.
+Fel: -3.0 kg går inte, vikten stoppades. Vikten är fortfarande 12.5 kg.
 Antal djur på djurhemmet: 3
 ```
 

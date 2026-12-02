@@ -29,7 +29,7 @@ public abstract class Djur {
 
     public void setVikt(double vikt) {
         if (vikt <= MIN_VIKT) {
-            System.out.println("Fel: " + vikt + " kg går inte, vikten stoppades.");
+            System.out.println("Fel: " + vikt + " kg går inte, vikten stoppades. Vikten är fortfarande " + this.vikt + " kg.");
         } else {
             this.vikt = vikt;
         }
